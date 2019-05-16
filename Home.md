@@ -46,7 +46,7 @@
 | 回  | 日付 | スライド | 配布物 | 午前内容 | 午後内容 |
 |:---:| ----- | :------: |:----:| -------- | ------ |
 | 01  | 05-13 |  |  | オリエン       | 総復習         |
-| 02  | 05-20 |  |  | ECMAScript     | Git応用        |
+| 02  | 05-20 | [PDF](slide/20190520.pdf) [PPT](slide/20190520.pptx) |  | ECMAScript     | Git応用        |
 | 03  | 05-27 |  |  | HTML5 アセット | MVC View       |
 | 04  | 06-03 |  |  | HTML5 Canvas   | MVC Model      |
 | 05  | 06-10 |  |  | HTML5 WebGL    | MVC Controller |
