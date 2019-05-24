@@ -4,6 +4,7 @@
 ## 目次
 1. [授業概要](#授業概要)
 1. [環境設定](#環境設定)
+1. [チュートリアル](#チュートリアル)
 1. [スライド・配布物](#スライド配布物)
 1. [理解度チェック](#理解度チェック)
 1. [その他](#その他)
@@ -14,7 +15,7 @@
 1. 出席
     * 講義内で説明します
 1. 課題
-    * [[オンライン対戦]] (提出日 2019/07/22 授業終了まで )
+    * [[オンライン対戦]]
     * 理解度チェック（全4〜5回程度）
 1. 持ち物
     * 必須：PC、筆記用具
@@ -29,9 +30,9 @@
         * [なぜ、あなたの仕事は終わらないのか](https://www.amazon.co.jp/dp/4905073413/ichikorocom-22)
 
 ## 環境設定
-* 昨年度のCentOSを利用します。
+* 昨年度のVirtualBox+CentOSを利用します。
     * もし削除してしまった場合は[再セットアップ](https://github.com/katsube/neec2018B/wiki/%E3%82%BB%E3%83%83%E3%83%88%E3%82%A2%E3%83%83%E3%83%97)を行ってください。
-        * 教室でダウンロードすると大変時間がかかるため、教卓にUSBメモリを取りに来てください。
+        * 教室でダウンロードすると大変時間がかかるため、USBメモリを教卓まで取りに来てください。
 
 
 * 実習用サーバへログインするためには「**公開鍵**」が必要です。
@@ -119,9 +120,22 @@
 
 ### 素材
 * 画像
-    * [ジュエルセイバー](http://www.jewel-s.jp/download/)
-    * [ゆるドラシル](http://yurudora.com/tkool/)
-    * [イラストや](https://www.irasutoya.com/)
+    * キャラデータなど
+        * [ジュエルセイバー](http://www.jewel-s.jp/download/)
+        * [ゆるドラシル](http://yurudora.com/tkool/)
+    * 背景
+        * [きまぐれアフター](https://k-after.at.webry.info/)
+    * 素材
+        * [イラストや](https://www.irasutoya.com/)
+        * [ajaxload](http://www.ajaxload.info/)
+* 音
+    * SE
+        * [効果音ラボ](https://soundeffect-lab.info/)
+        * [くらげ工房](http://www.kurage-kosho.info/)
+    * BGM
+        * [DOVA-SYNDROME](https://dova-s.jp/)
+        * [魔王魂](https://maoudamashii.jokersounds.com/) 
+        * [煉獄庭園](http://www.rengoku-teien.com/)
 * ビッグデータ
     * [情報学研究データリポジトリ](http://www.nii.ac.jp/dsc/idr/index.html)
 
