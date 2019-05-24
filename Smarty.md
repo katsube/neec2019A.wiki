@@ -108,6 +108,28 @@ template.tpl
 最終的に`&lt;b&gt;Helloworld&lt;/b&gt;`と出力されます。
 
 
+#### 時間を指定した書式で表示する
+
+index.php
+
+```php
+<?php
+require_once('smarty/libs/Smarty.class.php');
+
+$smarty = new Smarty();
+$smarty->assign('now', time());
+$smarty->display('template.tpl');
+```
+
+template.tpl
+
+```smarty
+{$now|date_format:'%Y-%m-%d %H:%M:%S'}
+```
+
+最終的に`2019-05-24 12:23:26`といった書式で現在の日時が出力されます。詳しい書式の指定方法については[公式ドキュメント](https://www.smarty.net/docs/ja/language.modifier.date.format.tpl)を参照してください。
+
+
 #### 検索置換を行う
 
 ```php
