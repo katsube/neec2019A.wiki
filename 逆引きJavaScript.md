@@ -90,7 +90,7 @@ window.onload = () => {
    * @return {void}
    */
   function imageLoad(images, callback){
-    let loaded = 0;    //ロードが完了した画像のカウンタ
+    let loaded = 0;    // ロードが完了した画像のカウンタ
 
     for (let i=0; i<images.length; i++){
       // 事前ロード
