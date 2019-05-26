@@ -56,7 +56,7 @@
 |:---:| ----- | :------: |:----:| -------- | ------ |
 | 01  | 05-13 |  |  | オリエン       | 総復習         |
 | 02  | 05-20 | [PDF](slide/20190520.pdf) [PPT](slide/20190520.pptx) |  | ECMAScript     | Git応用        |
-| 03  | 05-27 |  | [ZIP](attach/20190527.zip) | [HTML5] アセット | [MVC] View       |
+| 03  | 05-27 | [PDF](slide/20190527.pdf) | [ZIP](attach/20190527.zip) | [HTML5] アセット | [MVC] View       |
 | 04  | 06-03 |  |  | [HTML5] Canvas   | [MVC] Model      |
 | 05  | 06-10 |  |  | [HTML5] WebGL    | [MVC] Controller |
 | 06  | 06-17 |  |  | Node.js        | チーム制作1 |
