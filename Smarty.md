@@ -31,7 +31,6 @@
 
 ダウンロード後、圧縮されているファイルを解凍し`smarty`ディレクトリを利用したいプロジェクトの好きな場所に配置します。
 
-
 ### HelloWorld
 
 テンプレートの拡張子は`.tpl`とするのがお約束ですが、`.html`など自由につけてかまいません。ここでは`template.tpl`と命名しています。
@@ -52,11 +51,20 @@ Smartyクラスを利用しテンプレートに所定の文字列を差し込�
 
 ```php
 <?php
-require_once('smarty/libs/Smarty.class.php');
+require_once('./smarty/libs/Smarty.class.php');
 
 $smarty = new Smarty();
 $smarty->assign('message', 'Helloworld');
 $smarty->display('template.tpl');
+```
+
+実行する前に以下の作業を行います。
+
+```shellsession
+$ cd (index.phpが存在するディレクトリ)
+$ mkdir templates_c/
+$ chmod 666 templates_c/
+$ sudo chmod 755 -R smarty/
 ```
 
 テンプレートとPHPの2つのファイルを用意し、PHPを実行すると最終的に`<h1>{$message}</h1>`の部分が`<h1> Helloworld</h1>`に置き換わって表示されます。
@@ -70,7 +78,7 @@ index.php
 
 ```php
 <?php
-require_once('smarty/libs/Smarty.class.php');
+require_once('./smarty/libs/Smarty.class.php');
 
 $smarty = new Smarty();
 $smarty->assign('message', 'Helloworld');
@@ -92,7 +100,7 @@ index.php
 
 ```php
 <?php
-require_once('smarty/libs/Smarty.class.php');
+require_once('./smarty/libs/Smarty.class.php');
 
 $smarty = new Smarty();
 $smarty->assign('message', '<b>Helloworld</b>');
@@ -114,7 +122,7 @@ index.php
 
 ```php
 <?php
-require_once('smarty/libs/Smarty.class.php');
+require_once('./smarty/libs/Smarty.class.php');
 
 $smarty = new Smarty();
 $smarty->assign('now', time());
@@ -134,7 +142,7 @@ template.tpl
 
 ```php
 <?php
-require_once('smarty/libs/Smarty.class.php');
+require_once('./smarty/libs/Smarty.class.php');
 
 $smarty = new Smarty();
 $smarty->assign('message', 'たしたたにがたみはりんたごたしか食たべなたい');
@@ -156,7 +164,7 @@ index.php
 
 ```php
 <?php
-require_once('smarty/libs/Smarty.class.php');
+require_once('./smarty/libs/Smarty.class.php');
 
 $smarty = new Smarty();
 $smarty->assign('animal', 'cat');
@@ -181,7 +189,7 @@ index.php
 
 ```php
 <?php
-require_once('smarty/libs/Smarty.class.php');
+require_once('./smarty/libs/Smarty.class.php');
 
 $smarty = new Smarty();
 $smarty->assign('from', 3);
@@ -216,7 +224,7 @@ index.php
 
 ```php
 <?php
-require_once('smarty/libs/Smarty.class.php');
+require_once('./smarty/libs/Smarty.class.php');
 
 $smarty = new Smarty();
 $smarty->assign('animals', ['apple', 'banana', 'orange']);
@@ -239,7 +247,7 @@ index.php
 
 ```php
 <?php
-require_once('smarty/libs/Smarty.class.php');
+require_once('./smarty/libs/Smarty.class.php');
 
 $value = [
     'name'    => '太郎'
@@ -266,7 +274,7 @@ index.php
 
 ```php
 <?php
-require_once('smarty/libs/Smarty.class.php');
+require_once('./smarty/libs/Smarty.class.php');
 
 $value = [
     ['name'=>'太郎', 'address'=>'北海道']
@@ -298,7 +306,7 @@ index.php
 
 ```php
 <?php
-require_once('smarty/libs/Smarty.class.php');
+require_once('./smarty/libs/Smarty.class.php');
 
 $smarty = new Smarty();
 $smarty->display('template.tpl');
@@ -336,7 +344,7 @@ index.php
 
 ```php
 <?php
-require_once('smarty/libs/Smarty.class.php');
+require_once('./smarty/libs/Smarty.class.php');
 
 $smarty = new Smarty();
 $smarty->display('template.tpl');
@@ -361,7 +369,7 @@ index.php
 
 ```php
 <?php
-require_once('smarty/libs/Smarty.class.php');
+require_once('./smarty/libs/Smarty.class.php');
 
 $smarty = new Smarty();
 $smarty->display('template.tpl');
@@ -394,7 +402,7 @@ Smartyには様々な設定項目が用意されています。開発中に変�
 
 ```php
 <?php
-require_once('smarty/libs/Smarty.class.php');
+require_once('./smarty/libs/Smarty.class.php');
 
 /**
  * Smartyインスタンスを生成し返却する
