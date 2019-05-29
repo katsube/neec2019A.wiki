@@ -37,20 +37,20 @@ $smarty->display('template.tpl');
 ```php
 <?php
 class BaseModel {
-	// コンストラクタ
-	function __construct(){
-		$this->_connect();
-	}
+    // コンストラクタ
+    function __construct(){
+        $this->_connect();
+    }
 
-	// SQLを実行
-	function query(){
+    // SQLを実行
+    function query(){
       // 具体的な処理
-	}
+    }
 
-	// DBへ接続
-	private function _connect(){
+    // DBへ接続
+    private function _connect(){
       // 具体的な処理
-	}
+    }
 }
 ```
 
@@ -65,18 +65,18 @@ class BaseModel {
 require_once('./models/BaseModel.php');
 
 class MessageModel extends BaseModel{
-	function get(){
-		return( $this->query('SELECT * FROM Chat') );
-	}
+    function get(){
+        return( $this->query('SELECT * FROM Chat') );
+    }
 
-	function add($uname, $msg){
-		$ret = $this->query(
-			  'INSERT INTO Chat(uname, msg, regist) VALUES(?,?,?)'
-			, [$uname, $msg, time()]
-		);
+    function add($uname, $msg){
+        $ret = $this->query(
+              'INSERT INTO Chat(uname, msg, regist) VALUES(?,?,?)'
+            , [$uname, $msg, time()]
+        );
 
-		return($ret);
-	}
+        return($ret);
+    }
 }
 ```
 
