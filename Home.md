@@ -45,7 +45,7 @@
 1. [[Git応用]]
 1. MVC
     * View - [[Smarty]]
-    * Model
+    * [[Model]]
     * Controller
 1. [[SCRUM]]
 1. [[a-frame]]
