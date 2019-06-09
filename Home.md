@@ -46,7 +46,7 @@
 1. MVC
     * View - [[Smarty]]
     * [[Model]]
-    * Controller
+    * [[Controller]]
 1. [[SCRUM]]
 1. [[a-frame]]
 
