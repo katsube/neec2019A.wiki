@@ -75,7 +75,7 @@
 |:-----:| ------- | -------|
 | 05-13 | [PDF](docs/check/1st_20190513.pdf) | 昨年度の復習  |
 | 05-27 | [PDF](docs/check/2nd_20190527.pdf) | Git応用/ECMAScript |
-| - |  |  |
+| 06-17 | [ZIP](docs/check/3rd_20190617.zip) | HTML5/MVC |
 | - |  |  |
 | - |  |  |
 
