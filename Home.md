@@ -60,7 +60,7 @@
 | 04  | 06-03 | [PDF](slide/20190603.pdf) | [ZIP](attach/20190603.zip) | [HTML5] Canvas   | [MVC] Model      |
 | 05  | 06-10 | [PDF](slide/20190610.pdf) | [ZIP](attach/20190610.zip) | [HTML5] WebGL    | [MVC] Controller |
 | 06  | 06-17 | [PDF](slide/20190617.pdf) | [ZIP](attach/20190617.zip) | Node.js        | チーム制作1 |
-| 07  | 06-24 |  | [ZIP](attach/20190624.zip) | Socket.io 1    | チーム制作2 |
+| 07  | 06-24 | [PDF](slide/20190624.pdf) | [ZIP](attach/20190624.zip) | Socket.io 1    | チーム制作2 |
 | 08  | 07-01 |  |  | Socket.io 2    | チーム制作3 |
 | 09  | 07-08 |  |  | Socket.io 3    | チーム制作4 |
 | 10  | 07-15 |  |  | チーム制作5    | チーム制作6 |
