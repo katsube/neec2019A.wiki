@@ -44,6 +44,7 @@
     * [[ポート番号]]
 1. [[ECMAScript]]
     * [[逆引きJavaScript]]
+    * [[JSプロジェクトの初め方]]
 1. [[Git応用]]
 1. MVC
     * View - [[Smarty]]
