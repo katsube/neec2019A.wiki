@@ -67,7 +67,7 @@ $ cat package.json
 {
   "name": "myproject",
   "version": "1.0.0",
-  "description": "",
+  "description": "プロジェクトの説明",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
@@ -116,7 +116,7 @@ $ cat package.json
 {
   "name": "myproject",
   "version": "1.0.0",
-  "description": "",
+  "description": "プロジェクトの説明",
   "main": "index.js",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1"
