@@ -84,8 +84,7 @@ AMの授業中に作成した「サンプル」を以下のリポジトリにア
 | 05-13 | [PDF](docs/check/1st_20190513.pdf) | 昨年度の復習  |  |
 | 05-27 | [PDF](docs/check/2nd_20190527.pdf) | Git応用/ECMAScript | |
 | 06-17 | [ZIP](docs/check/3rd_20190617.zip) | HTML5/MVC | [ソース](https://gist.github.com/katsube/d4bb7c173b776d712568c150dcaacbc1) |
-| - |  |  | |
-| - |  |  | |
+| 07-08 | [PDF](docs/check/4th_20190708.pdf) | SCRUM/Socket.io | |
 
 * 提出は印刷した物のみ受理します
 * 学籍番号、氏名が記入されていない、または本人が特定できない場合は受理できません
