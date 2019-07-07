@@ -65,7 +65,7 @@
 | 06  | 06-17 | [PDF](slide/20190617.pdf) | [ZIP](attach/20190617.zip) | Node.js        | チーム制作1 |
 | 07  | 06-24 | [PDF](slide/20190624.pdf) | [ZIP](attach/20190624.zip) | Socket.io 1    | チーム制作2 |
 | 08  | 07-01 | [PDF](slide/20190701.pdf) | [ZIP](attach/20190701.zip) | Socket.io 2    | チーム制作3 |
-| 09  | 07-08 |  | [ZIP](attach/20190708.zip) | Socket.io 3    | チーム制作4 |
+| 09  | 07-08 | [PDF](slide/20190708.pdf) | [ZIP](attach/20190708.zip) | Socket.io 3    | チーム制作4 |
 | 10  | 07-15 |  |  | チーム制作5    | チーム制作6 |
 | 11  | 07-22 |  |  | 発表会準備     | 発表会 |
 | 12  | 10-07 |  |  | まとめ         | まとめ |
@@ -89,6 +89,7 @@ AMの授業中に作成した「サンプル」を以下のリポジトリにア
 * 提出は印刷した物のみ受理します
 * 学籍番号、氏名が記入されていない、または本人が特定できない場合は受理できません
 * 自身で印刷する場合は1つのPDFが2ページ分ありますので、両面印刷を行うかバラバラにならないようホッチキスなどで留めてから提出してください。
+* 再提出は何度でも可能です。
 
 
 ## その他
@@ -124,7 +125,7 @@ AMの授業中に作成した「サンプル」を以下のリポジトリにア
 | JavaScript  | [MDN](https://developer.mozilla.org/ja/docs/Web/JavaScript) |
 | PHP         | [php.net](http://php.net/manual/ja/) |
 | MySQL       | [MySQL.com](https://dev.mysql.com/doc/refman/5.6/ja/) |
-| Node        | [Express](http://hideyukisaito.github.io/expressjs-doc_ja/guide/) [Socket.IO](https://socket.io/) |
+| Node.js     | [Express](http://hideyukisaito.github.io/expressjs-doc_ja/guide/) [Socket.IO](https://socket.io/) |
 
 ### 素材
 * 画像
